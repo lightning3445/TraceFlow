@@ -6,49 +6,47 @@
   A modern full-stack application to report, manage, assign, and track software issues efficiently.
 </p>
 
-<table align="center" style="border: none; border-collapse: collapse;">
-  <tr style="border: none;">
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
-      <br />
-      <strong>React</strong>
-      <br />
-      Frontend
-    </td>
+<p align="center">
+  <span style="display: inline-block; text-align: center; margin: 10px;">
+    <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
+    <br />
+    <strong>React</strong>
+    <br />
+    Frontend
+  </span>
 
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" alt="Node.js" />
-      <br />
-      <strong>Node.js</strong>
-      <br />
-      Backend
-    </td>
+  <span style="display: inline-block; text-align: center; margin: 10px;">
+    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" alt="Node.js" />
+    <br />
+    <strong>Node.js</strong>
+    <br />
+    Backend
+  </span>
 
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" alt="Express.js" />
-      <br />
-      <strong>Express.js</strong>
-      <br />
-      Backend
-    </td>
+  <span style="display: inline-block; text-align: center; margin: 10px;">
+    <img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" alt="Express.js" />
+    <br />
+    <strong>Express.js</strong>
+    <br />
+    Backend
+  </span>
 
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
-      <br />
-      <strong>MongoDB</strong>
-      <br />
-      Database
-    </td>
+  <span style="display: inline-block; text-align: center; margin: 10px;">
+    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
+    <br />
+    <strong>MongoDB</strong>
+    <br />
+    Database
+  </span>
 
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" alt="Tailwind CSS" />
-      <br />
-      <strong>Tailwind CSS</strong>
-      <br />
-      Styling
-    </td>
-  </tr>
-</table>
+  <span style="display: inline-block; text-align: center; margin: 10px;">
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" alt="Tailwind CSS" />
+    <br />
+    <strong>Tailwind CSS</strong>
+    <br />
+    Styling
+  </span>
+</p>
 ---
 
 ## 📌 About the Project
