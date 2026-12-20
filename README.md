@@ -7,45 +7,31 @@
 </p>
 
 <p align="center">
-  <span style="display: inline-block; text-align: center; margin: 10px;">
-    <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
-    <br />
-    <strong>React</strong>
-    <br />
-    Frontend
-  </span>
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="35" alt="React" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="35" alt="Node.js" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/000000" width="35" alt="Express.js" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" width="35" alt="MongoDB" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="35" alt="Tailwind CSS" />
+</p>
 
-  <span style="display: inline-block; text-align: center; margin: 10px;">
-    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" alt="Node.js" />
-    <br />
-    <strong>Node.js</strong>
-    <br />
-    Backend
-  </span>
+<p align="center">
+  <strong>React</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Node.js</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Express.js</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>MongoDB</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Tailwind CSS</strong>
+</p>
 
-  <span style="display: inline-block; text-align: center; margin: 10px;">
-    <img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" alt="Express.js" />
-    <br />
-    <strong>Express.js</strong>
-    <br />
-    Backend
-  </span>
-
-  <span style="display: inline-block; text-align: center; margin: 10px;">
-    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
-    <br />
-    <strong>MongoDB</strong>
-    <br />
-    Database
-  </span>
-
-  <span style="display: inline-block; text-align: center; margin: 10px;">
-    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" alt="Tailwind CSS" />
-    <br />
-    <strong>Tailwind CSS</strong>
-    <br />
-    Styling
-  </span>
+<p align="center">
+  Frontend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Database&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Styling
 </p>
 ---
 
