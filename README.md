@@ -7,11 +7,49 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Frontend" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js Backend" />
-  <img src="https://img.shields.io/badge/API_Framework-Express.js-black?style=for-the-badge&logo=express&logoColor=white" alt="Express.js API Framework" />
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Database" />
-  <img src="https://img.shields.io/badge/Styling-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS Styling" />
+  <a href="https://react.dev/">
+    <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" alt="React" />
+    <br />
+    <strong>React</strong>
+    <br />
+    Frontend
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <a href="https://nodejs.org/">
+    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="45" alt="Node.js" />
+    <br />
+    <strong>Node.js</strong>
+    <br />
+    Backend
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <a href="https://expressjs.com/">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/express.svg" width="45" alt="Express.js" />
+    <br />
+    <strong>Express.js</strong>
+    <br />
+    API Framework
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <a href="https://www.mongodb.com/">
+    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="45" alt="MongoDB" />
+    <br />
+    <strong>MongoDB</strong>
+    <br />
+    Database
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <a href="https://tailwindcss.com/">
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="45" alt="Tailwind CSS" />
+    <br />
+    <strong>Tailwind CSS</strong>
+    <br />
+    Styling
+  </a>
 </p>
 
 ---
