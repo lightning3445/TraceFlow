@@ -23,7 +23,7 @@
       Backend
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/express/000000" width="40" alt="Express.js" />
+      <img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" alt="Express.js" />
       <br />
       <strong>Express.js</strong>
       <br />
