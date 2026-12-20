@@ -1,5 +1,5 @@
  <h1 align="center">
-  TraceFlow – Full-Stack Bug Tracking & Issue Management System
+  TraceFlow – Bug Tracking & Issue Management System
 </h1>
 
 <p align="center">
