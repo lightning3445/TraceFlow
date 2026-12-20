@@ -2,15 +2,15 @@
 
 \<p align="center">   A modern full-stack application to report, manage, assign, and track software issues efficiently. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express](https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge\&logo=express)" />   \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express](https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge\&logo=express)" alt="Express.js" />   \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" /> \</p>
 
 ---
 
-## 📌 About The Project
+## 📌 About the Project
 
 **TraceFlow** is a full-stack Bug Tracking and Issue Management System designed to simplify how development teams report, assign, manage, and monitor software issues.
 
-It provides separate interfaces for Administrators and Employees, allowing teams to manage issues, track their progress, and maintain better visibility over ongoing development tasks.
+It provides separate interfaces for Administrators and Employees, helping teams manage issues, track progress, and maintain visibility over ongoing development tasks.
 
 ## ✨ Key Features
 
@@ -83,6 +83,12 @@ TraceFlow/
 
 Follow these steps to run TraceFlow locally.
 
+### Prerequisites
+
+- Node.js and npm
+- MongoDB installed locally or a MongoDB Atlas account
+- Git
+
 ### 1. Clone the Repository
 
 ```bash
@@ -95,42 +101,34 @@ git clone https://github.com/lightning3445/TraceFlow.git
 cd TraceFlow
 ```
 
-### 3. Setup Backend
+### 3. Setup the Backend
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and configure your MongoDB connection string and other environment variables required by the backend.
+Create a `.env` file inside the `backend` folder and add the environment variables required by the backend, including your MongoDB connection string.
 
-Start the backend using the development script defined in `backend/package.json`.
+Start the backend using the development script configured in `backend/package.json`.
 
-### 4. Setup Frontend
+### 4. Setup the Frontend
 
-Open another terminal:
+Open a second terminal from the project root:
 
 ```bash
-cd frontend
+cd TraceFlow/frontend
 npm install
 npm run dev
 ```
 
 ### 5. Database Configuration
 
-Make sure MongoDB is running or configure a MongoDB Atlas connection in your backend environment variables.
+Make sure MongoDB is running locally or configure your MongoDB Atlas connection string in the backend `.env` file.
 
 ## 🖥️ Application Screenshots
 
-Add screenshots of the application below to showcase its interface.
-
-| Welcome Page                     | Admin Dashboard                     |
-| -------------------------------- | ----------------------------------- |
-| Add welcome page screenshot here | Add admin dashboard screenshot here |
-
-| Employee Dashboard                     | Issue Management                     |
-| -------------------------------------- | ------------------------------------ |
-| Add employee dashboard screenshot here | Add issue management screenshot here |
+Screenshots of the Welcome Page, Admin Dashboard, Employee Dashboard, and Issue Management interface can be added here.
 
 ## 🎯 Project Goals
 
@@ -152,6 +150,10 @@ B.Sc. IT Graduate | Full-Stack Developer
 
 ---
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+\<p align="center">
+&#x20; ⭐ If you find this project interesting, consider giving it a star!
+\</p>
 
-\<p align="center">   Built with ❤️ by Dhruv Gupta \</p>
+\<p align="center">
+&#x20; Built with ❤️ by Dhruv Gupta
+\</p>
