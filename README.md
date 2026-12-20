@@ -7,50 +7,41 @@
 </p>
 
 <p align="center">
-  <a href="https://react.dev/" title="React - Frontend">
-    <img src="https://cdn.simpleicons.org/react/61DAFB" width="42" height="42" alt="React" />
-    <br />
-    <strong>React</strong>
-    <br />
-    Frontend
-  </a>
-  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" alt="React" />
+  <br />
+  <strong>React</strong>
+  <br />
+  Frontend
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://nodejs.org/" title="Node.js - Backend">
-    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="42" height="42" alt="Node.js" />
-    <br />
-    <strong>Node.js</strong>
-    <br />
-    Backend
-  </a>
-  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="45" alt="Node.js" />
+  <br />
+  <strong>Node.js</strong>
+  <br />
+  Backend
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://expressjs.com/" title="Express.js - API">
-    <img src="https://cdn.simpleicons.org/express/000000" width="42" height="42" alt="Express.js" />
-    <br />
-    <strong>Express.js</strong>
-    <br />
-    API
-  </a>
-  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/FFFFFF" width="45" alt="Express.js" />
+  <br />
+  <strong>Express.js</strong>
+  <br />
+  Backend
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://www.mongodb.com/" title="MongoDB - Database">
-    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="42" height="42" alt="MongoDB" />
-    <br />
-    <strong>MongoDB</strong>
-    <br />
-    Database
-  </a>
-  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" width="45" alt="MongoDB" />
+  <br />
+  <strong>MongoDB</strong>
+  <br />
+  Database
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://tailwindcss.com/" title="Tailwind CSS - Styling">
-    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="42" height="42" alt="Tailwind CSS" />
-    <br />
-    <strong>Tailwind CSS</strong>
-    <br />
-    Styling
-  </a>
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="45" alt="Tailwind CSS" />
+  <br />
+  <strong>Tailwind CSS</strong>
+  <br />
+  Styling
 </p>
+
 ---
 
 ## 📌 About the Project
