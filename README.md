@@ -6,45 +6,49 @@
   A modern full-stack application to report, manage, assign, and track software issues efficiently.
 </p>
 
-<table align="center" border="0" style="border: none; border-collapse: collapse;">
-  <tr style="border: none;">
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
-      <br />
-      <strong>React</strong>
-      <br />
-      Frontend
-    </td>
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" alt="Node.js" />
-      <br />
-      <strong>Node.js</strong>
-      <br />
-      Backend
-    </td>
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" alt="Express.js" />
-      <br />
-      <strong>Express.js</strong>
-      <br />
-      Backend
-    </td>
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
-      <br />
-      <strong>MongoDB</strong>
-      <br />
-      Database
-    </td>
-    <td align="center" style="border: none;">
-      <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" alt="Tailwind CSS" />
-      <br />
-      <strong>Tailwind CSS</strong>
-      <br />
-      Styling
-    </td>
-  </tr>
-</table>
+<div align="center" style="display: flex; justify-content: center; gap: 35px; flex-wrap: wrap;">
+
+  <div align="center">
+    <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
+    <br />
+    <strong>React</strong>
+    <br />
+    Frontend
+  </div>
+
+  <div align="center">
+    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="40" alt="Node.js" />
+    <br />
+    <strong>Node.js</strong>
+    <br />
+    Backend
+  </div>
+
+  <div align="center">
+    <img src="https://cdn.simpleicons.org/express/000000" width="40" alt="Express.js" />
+    <br />
+    <strong>Express.js</strong>
+    <br />
+    Backend
+  </div>
+
+  <div align="center">
+    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
+    <br />
+    <strong>MongoDB</strong>
+    <br />
+    Database
+  </div>
+
+  <div align="center">
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" alt="Tailwind CSS" />
+    <br />
+    <strong>Tailwind CSS</strong>
+    <br />
+    Styling
+  </div>
+
+</div>
 
 ---
 
