@@ -6,7 +6,7 @@
   A modern full-stack application to report, manage, assign, and track software issues efficiently.
 </p>
 
-<table align="center">
+<table align="center" border="0" cellpadding="10" cellspacing="0">
   <tr>
     <td align="center">
       <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" />
