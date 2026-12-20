@@ -1,8 +1,16 @@
-# 🚀 TraceFlow – Full-Stack Bug Tracking & Issue Management System
+ 🚀 TraceFlow – Full-Stack Bug Tracking & Issue Management System
 
-\<p align="center">   A modern full-stack application to report, manage, assign, and track software issues efficiently. \</p>
+<p align="center">
+  A modern full-stack application to report, manage, assign, and track software issues efficiently.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express](https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge\&logo=express)" alt="Express.js" />   \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
 ---
 
@@ -108,13 +116,13 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the `backend` folder and add the environment variables required by the backend, including your MongoDB connection string.
+Create a `.env` file inside the `backend` folder and configure your MongoDB connection string and other environment variables required by the backend.
 
 Start the backend using the development script configured in `backend/package.json`.
 
 ### 4. Setup the Frontend
 
-Open a second terminal from the project root:
+Open another terminal from the project root:
 
 ```bash
 cd TraceFlow/frontend
@@ -124,11 +132,19 @@ npm run dev
 
 ### 5. Database Configuration
 
-Make sure MongoDB is running locally or configure your MongoDB Atlas connection string in the backend `.env` file.
+Make sure MongoDB is running locally or configure your MongoDB Atlas connection string in the backend environment variables.
 
 ## 🖥️ Application Screenshots
 
-Screenshots of the Welcome Page, Admin Dashboard, Employee Dashboard, and Issue Management interface can be added here.
+Add screenshots of the application below to showcase its interface.
+
+| Welcome Page                     | Admin Dashboard                     |
+| -------------------------------- | ----------------------------------- |
+| Add welcome page screenshot here | Add admin dashboard screenshot here |
+
+| Employee Dashboard                     | Issue Management                     |
+| -------------------------------------- | ------------------------------------ |
+| Add employee dashboard screenshot here | Add issue management screenshot here |
 
 ## 🎯 Project Goals
 
@@ -149,11 +165,3 @@ B.Sc. IT Graduate | Full-Stack Developer
 - Project Repository: [TraceFlow](https://github.com/lightning3445/TraceFlow)
 
 ---
-
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
-
-\<p align="center">
-&#x20; Built with ❤️ by Dhruv Gupta
-\</p>
